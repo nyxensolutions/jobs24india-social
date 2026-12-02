@@ -376,5 +376,23 @@
     "facebook": "1371935239337381_122150646651468144",
     "network": "facebook",
     "at": "2026-11-30T17:16:25.131Z"
+  },
+  {
+    "slotKey": "2026-12-02-blog-onepager",
+    "slug": "how-to-spot-a-fake-job-offer",
+    "format": "onepager",
+    "lang": "hi",
+    "instagram": "18128911970005019",
+    "network": "instagram",
+    "at": "2026-12-02T11:57:02.434Z"
+  },
+  {
+    "slotKey": "2026-12-02-blog-onepager-fb",
+    "slug": "how-to-spot-a-fake-job-offer",
+    "format": "onepager",
+    "lang": "hi",
+    "facebook": "1371935239337381_122151111417468144",
+    "network": "facebook",
+    "at": "2026-12-02T11:57:08.780Z"
   }
 ]
