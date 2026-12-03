@@ -412,5 +412,23 @@
     "facebook": "1371935239337381_122151316305468144",
     "network": "facebook",
     "at": "2026-12-03T05:36:25.909Z"
+  },
+  {
+    "slotKey": "2026-12-03-promo",
+    "slug": "emp-why-us",
+    "format": "promo",
+    "lang": "en",
+    "instagram": "18212754412370052",
+    "network": "instagram",
+    "at": "2026-12-03T08:03:21.471Z"
+  },
+  {
+    "slotKey": "2026-12-03-promo-fb",
+    "slug": "emp-why-us",
+    "format": "promo",
+    "lang": "en",
+    "facebook": "1371935239337381_122151336993468144",
+    "network": "facebook",
+    "at": "2026-12-03T08:03:28.953Z"
   }
 ]
