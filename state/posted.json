@@ -394,5 +394,23 @@
     "facebook": "1371935239337381_122151111417468144",
     "network": "facebook",
     "at": "2026-12-02T11:57:08.780Z"
+  },
+  {
+    "slotKey": "2026-12-03-blog-carousel",
+    "slug": "data-entry-jobs-from-home-real-pay",
+    "format": "carousel",
+    "lang": "hi",
+    "instagram": "18081800183719922",
+    "network": "instagram",
+    "at": "2026-12-03T05:36:14.522Z"
+  },
+  {
+    "slotKey": "2026-12-03-blog-carousel-fb",
+    "slug": "data-entry-jobs-from-home-real-pay",
+    "format": "carousel",
+    "lang": "hi",
+    "facebook": "1371935239337381_122151316305468144",
+    "network": "facebook",
+    "at": "2026-12-03T05:36:25.909Z"
   }
 ]
