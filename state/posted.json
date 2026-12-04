@@ -448,5 +448,23 @@
     "facebook": "1371935239337381_122151620091468144",
     "network": "facebook",
     "at": "2026-12-04T08:21:39.177Z"
+  },
+  {
+    "slotKey": "2026-12-04-blog-carousel",
+    "slug": "common-interview-questions-freshers-answers",
+    "format": "carousel",
+    "lang": "hi",
+    "instagram": "17912123379332725",
+    "network": "instagram",
+    "at": "2026-12-04T14:03:54.051Z"
+  },
+  {
+    "slotKey": "2026-12-04-blog-carousel-fb",
+    "slug": "common-interview-questions-freshers-answers",
+    "format": "carousel",
+    "lang": "hi",
+    "facebook": "1371935239337381_122151694497468144",
+    "network": "facebook",
+    "at": "2026-12-04T14:04:07.586Z"
   }
 ]
