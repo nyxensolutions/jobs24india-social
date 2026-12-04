@@ -430,5 +430,23 @@
     "facebook": "1371935239337381_122151336993468144",
     "network": "facebook",
     "at": "2026-12-03T08:03:28.953Z"
+  },
+  {
+    "slotKey": "2026-12-04-blog-onepager",
+    "slug": "warehouse-jobs-in-greater-noida",
+    "format": "onepager",
+    "lang": "hi",
+    "instagram": "18174104752462511",
+    "network": "instagram",
+    "at": "2026-12-04T08:21:32.299Z"
+  },
+  {
+    "slotKey": "2026-12-04-blog-onepager-fb",
+    "slug": "warehouse-jobs-in-greater-noida",
+    "format": "onepager",
+    "lang": "hi",
+    "facebook": "1371935239337381_122151620091468144",
+    "network": "facebook",
+    "at": "2026-12-04T08:21:39.177Z"
   }
 ]
