@@ -466,5 +466,23 @@
     "facebook": "1371935239337381_122151694497468144",
     "network": "facebook",
     "at": "2026-12-04T14:04:07.586Z"
+  },
+  {
+    "slotKey": "2026-12-05-promo",
+    "slug": "seek-free",
+    "format": "promo",
+    "lang": "hi",
+    "instagram": "18112742564623778",
+    "network": "instagram",
+    "at": "2026-12-05T15:53:37.412Z"
+  },
+  {
+    "slotKey": "2026-12-05-promo-fb",
+    "slug": "seek-free",
+    "format": "promo",
+    "lang": "hi",
+    "facebook": "1371935239337381_122151950739468144",
+    "network": "facebook",
+    "at": "2026-12-05T15:53:44.199Z"
   }
 ]
