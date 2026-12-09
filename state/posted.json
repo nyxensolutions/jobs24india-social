@@ -558,5 +558,23 @@
     "facebook": "1371935239337381_122153159817468144",
     "network": "facebook",
     "at": "2026-12-09T19:16:17.620Z"
+  },
+  {
+    "slotKey": "2026-12-10-promo",
+    "slug": "emp-post-free",
+    "format": "promo",
+    "lang": "en",
+    "instagram": "18045296879641526",
+    "network": "instagram",
+    "at": "2026-12-09T21:33:57.979Z"
+  },
+  {
+    "slotKey": "2026-12-10-promo-fb",
+    "slug": "emp-post-free",
+    "format": "promo",
+    "lang": "en",
+    "facebook": "1371935239337381_122153193243468144",
+    "network": "facebook",
+    "at": "2026-12-09T21:34:04.652Z"
   }
 ]
