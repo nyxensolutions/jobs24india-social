@@ -540,5 +540,23 @@
     "facebook": "1371935239337381_122152904091468144",
     "network": "facebook",
     "at": "2026-12-09T00:15:20.816Z"
+  },
+  {
+    "slotKey": "2026-12-10-blog-carousel",
+    "slug": "delivery-jobs-in-noida-salary-guide",
+    "format": "carousel",
+    "lang": "hi",
+    "instagram": "18136805971813789",
+    "network": "instagram",
+    "at": "2026-12-09T19:16:05.574Z"
+  },
+  {
+    "slotKey": "2026-12-10-blog-carousel-fb",
+    "slug": "delivery-jobs-in-noida-salary-guide",
+    "format": "carousel",
+    "lang": "hi",
+    "facebook": "1371935239337381_122153159817468144",
+    "network": "facebook",
+    "at": "2026-12-09T19:16:17.620Z"
   }
 ]
