@@ -218,6 +218,34 @@
     padding: 3cqw 5.5cqw; border-radius: 2.2cqw;
   }
 
+  /* ── Job card ─────────────────────────────────────────────────────────────
+     One real vacancy. Split like a one-pager, but the navy block carries the
+     role and the employer rather than a claim, because on this card the job
+     title is the hook. */
+  .job-role {
+    font-size: 8.4cqw; font-weight: 900; line-height: 1.2;
+    letter-spacing: -0.01em; text-wrap: balance;
+  }
+  .job-company {
+    font-size: 4.6cqw; font-weight: 600; color: #cfe0ff; margin-top: 1.5cqw;
+  }
+  /* 9.2cqw, not 11: a full range like "₹15,000 – ₹25,000" wraps at the larger
+     size, and a salary broken across two lines reads as two numbers. */
+  .job-pay {
+    font-size: 9.2cqw; font-weight: 900; line-height: 1.14;
+    color: var(--money); letter-spacing: -0.02em;
+  }
+  .job-pay-label {
+    font-size: 3.9cqw; font-weight: 700; color: #707c8b; letter-spacing: .03em;
+  }
+  .job-meta {
+    display: flex; flex-wrap: wrap; gap: 2.2cqw; margin-top: 1cqw;
+  }
+  .job-chip {
+    font-size: 3.9cqw; font-weight: 700; color: #2c3a4c;
+    background: #eef1f5; border-radius: 1.4cqw; padding: 1.6cqw 3cqw;
+  }
+
   .card-foot {
     position: relative; z-index: 2;
     display: flex; align-items: center; justify-content: space-between;
@@ -360,7 +388,41 @@
     document.getElementById("root").append(card);
   }
 
+  function renderJob(slide, meta) {
+    const card = el("div", "card is-split");
+    card.append(el("div", "ring ring-a"));
+
+    const top = el("div", "split-top");
+    const row = el("div", "card-top");
+    row.append(logo(true, false));
+    row.append(el("span", "eyebrow", meta.tag));
+    top.append(row);
+    top.append(el("div", "job-role", slide.role));
+    if (slide.company) top.append(el("div", "job-company", slide.company));
+    card.append(top);
+
+    const body = el("div", "split-body");
+    if (slide.pay) {
+      body.append(el("div", "job-pay-label", slide.payLabel));
+      body.append(el("div", "job-pay", slide.pay));
+    }
+    const meta2 = el("div", "job-meta");
+    for (const chip of slide.chips || []) meta2.append(el("span", "job-chip", chip));
+    body.append(meta2);
+    card.append(body);
+
+    card.append(el("div", "split-cta", slide.cta));
+
+    const foot = el("div", "card-foot");
+    foot.append(el("span", "foot-url", "jobs24india.com"));
+    foot.append(el("span", "foot-bar"));
+    card.append(foot);
+
+    document.getElementById("root").append(card);
+  }
+
   function render(slide, meta) {
+    if (slide.kind === "job") return renderJob(slide, meta);
     if (slide.kind === "endcard") return renderEndCard(slide);
     if (slide.kind === "promo") return renderPromo(slide, meta);
     if (slide.kind === "onepager") return renderOnePager(slide, meta);

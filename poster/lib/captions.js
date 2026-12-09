@@ -144,4 +144,43 @@ function promoFacebook({ audience, title, url }) {
   return [...lines, "", (PROMO_TAGS[audience] || []).slice(0, 3).join(" ")].join("\n");
 }
 
-module.exports = { instagram, facebook, promoInstagram, promoFacebook };
+/**
+ * Job cards.
+ *
+ * The only posts the account makes about a specific, live vacancy, so the
+ * caption carries the facts a seeker needs before they decide to tap: role,
+ * employer, pay, place.
+ *
+ * Facebook gets `searchUrl`, never the job's own page. A listing expires in
+ * thirty days and the page 404s from that moment, while the post stays up for
+ * ever — the search link still shows every open job of that kind in that city
+ * a year later. Instagram does not linkify text at all, so it points at the
+ * bio either way.
+ */
+function jobInstagram({ title, company, city, pay, tag }) {
+  return [
+    `${title} — ${company}`,
+    `${city} · ${pay}`,
+    "",
+    "अभी अप्लाई करें — लिंक बायो में।",
+    "जॉब्स24इंडिया पर अप्लाई करना पूरी तरह मुफ्त है।",
+    "",
+    [...(TAGS_BY_TAG[tag] || []), "#नौकरी", "#जॉब", "#Jobs24India"].slice(0, 5).join(" "),
+  ].join("\n");
+}
+
+function jobFacebook({ title, company, city, pay, searchUrl, tag }) {
+  return [
+    `${title} — ${company}`,
+    `${city} · ${pay}`,
+    "",
+    "इस तरह की सभी नौकरियां यहां देखें:",
+    searchUrl,
+    "",
+    "अप्लाई करना पूरी तरह मुफ्त है।",
+    "",
+    [...(TAGS_BY_TAG[tag] || []).slice(0, 2), "#नौकरी", "#Jobs24India"].join(" "),
+  ].join("\n");
+}
+
+module.exports = { instagram, facebook, promoInstagram, promoFacebook, jobInstagram, jobFacebook };

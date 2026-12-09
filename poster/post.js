@@ -31,7 +31,8 @@ const DRY = process.env.DRY_RUN === "1";
 const FORMAT =
   SLOT === "blog-onepager" ? "onepager" :
   SLOT === "promo" ? "promo" :
-  SLOT === "reel" ? "reel" : "carousel";
+  SLOT === "reel" ? "reel" :
+  SLOT === "job" ? "job" : "carousel";
 
 /**
  * Promos only. Which audience this run speaks to, and so which language it
@@ -55,8 +56,8 @@ const RAW = `https://raw.githubusercontent.com/${REPO_OWNER}/${REPO_NAME}/${BRAN
 const log = msg => console.log(`[${SLOT}] ${msg}`);
 const fail = msg => { console.error(`[${SLOT}] ERROR: ${msg}`); process.exit(1); };
 
-if (!["blog-carousel", "blog-onepager", "promo", "reel"].includes(SLOT)) {
-  fail(`unknown slot "${SLOT}". Expected "blog-carousel", "blog-onepager", "promo" or "reel".`);
+if (!["blog-carousel", "blog-onepager", "promo", "reel", "job"].includes(SLOT)) {
+  fail(`unknown slot "${SLOT}". Expected "blog-carousel", "blog-onepager", "promo", "reel" or "job".`);
 }
 
 /** Hands a flag back to the workflow, which decides whether to raise an issue. */
@@ -72,13 +73,15 @@ function generate() {
     [
       // Reels need ffmpeg and a music bed, so they have their own generator
       // rather than another branch inside the still-image one.
-      FORMAT === "reel" ? "generators/generate-reel.js" : "generators/generate-carousel.js",
-      ...(FORMAT === "reel" ? [] : ["--format", FORMAT]),
+      FORMAT === "reel" ? "generators/generate-reel.js" :
+      FORMAT === "job" ? "generators/generate-job.js" :
+      "generators/generate-carousel.js",
+      ...(FORMAT === "reel" || FORMAT === "job" ? [] : ["--format", FORMAT]),
       ...(FORMAT === "promo" ? ["--audience", AUDIENCE] : []),
-      ...(FORMAT === "promo" || FORMAT === "reel" ? [] : ["--lang", LANG]),
+      ...(FORMAT === "promo" || FORMAT === "reel" || FORMAT === "job" ? [] : ["--lang", LANG]),
       // A promo is chosen from the bank by rotation, so a slug means nothing
       // to it; passing one through would be silently ignored.
-      ...(SLUG_ARG && FORMAT !== "promo" ? [SLUG_ARG] : []),
+      ...(SLUG_ARG && FORMAT !== "promo" && FORMAT !== "job" ? [SLUG_ARG] : []),
     ],
     { cwd: ROOT, stdio: "inherit" },
   );
@@ -148,12 +151,14 @@ async function main() {
   const imageUrls = manifest.files.map(f => `${RAW}/${f}`);
   // A promo's caption is written for its audience, not derived from a blog
   // post, so it comes from a different builder entirely.
-  const igCaption = FORMAT === "promo"
-    ? captions.promoInstagram(manifest)
-    : captions.instagram(manifest);
-  const fbCaption = FORMAT === "promo"
-    ? captions.promoFacebook(manifest)
-    : captions.facebook(manifest);
+  const igCaption =
+    FORMAT === "promo" ? captions.promoInstagram(manifest) :
+    FORMAT === "job" ? captions.jobInstagram(manifest) :
+    captions.instagram(manifest);
+  const fbCaption =
+    FORMAT === "promo" ? captions.promoFacebook(manifest) :
+    FORMAT === "job" ? captions.jobFacebook(manifest) :
+    captions.facebook(manifest);
 
   log(`${manifest.files.length} slides — "${manifest.title}"`);
   if (DRY) {
