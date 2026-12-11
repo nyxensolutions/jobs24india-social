@@ -594,5 +594,23 @@
     "facebook": "1371935239337381_122153450571468144",
     "network": "facebook",
     "at": "2026-12-10T21:15:11.993Z"
+  },
+  {
+    "slotKey": "2026-12-11-blog-onepager",
+    "slug": "driver-job-salary-in-india",
+    "format": "onepager",
+    "lang": "hi",
+    "instagram": "18124677455073601",
+    "network": "instagram",
+    "at": "2026-12-11T06:44:18.897Z"
+  },
+  {
+    "slotKey": "2026-12-11-blog-onepager-fb",
+    "slug": "driver-job-salary-in-india",
+    "format": "onepager",
+    "lang": "hi",
+    "facebook": "1371935239337381_122153534511468144",
+    "network": "facebook",
+    "at": "2026-12-11T06:44:24.952Z"
   }
 ]
