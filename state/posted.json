@@ -630,5 +630,23 @@
     "facebook": "1371935239337381_122153699919468144",
     "network": "facebook",
     "at": "2026-12-11T19:59:48.695Z"
+  },
+  {
+    "slotKey": "2026-12-12-blog-carousel",
+    "slug": "pf-withdrawal-process-explained",
+    "format": "carousel",
+    "lang": "hi",
+    "instagram": "18097047404210819",
+    "network": "instagram",
+    "at": "2026-12-11T22:15:45.086Z"
+  },
+  {
+    "slotKey": "2026-12-12-blog-carousel-fb",
+    "slug": "pf-withdrawal-process-explained",
+    "format": "carousel",
+    "lang": "hi",
+    "facebook": "1371935239337381_122153723787468144",
+    "network": "facebook",
+    "at": "2026-12-11T22:15:58.187Z"
   }
 ]
