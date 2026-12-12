@@ -648,5 +648,23 @@
     "facebook": "1371935239337381_122153723787468144",
     "network": "facebook",
     "at": "2026-12-11T22:15:58.187Z"
+  },
+  {
+    "slotKey": "2026-12-13-promo",
+    "slug": "seek-no-fee-warning",
+    "format": "promo",
+    "lang": "hi",
+    "instagram": "18401489317165125",
+    "network": "instagram",
+    "at": "2026-12-12T22:38:40.116Z"
+  },
+  {
+    "slotKey": "2026-12-13-promo-fb",
+    "slug": "seek-no-fee-warning",
+    "format": "promo",
+    "lang": "hi",
+    "facebook": "1371935239337381_122153978835468144",
+    "network": "facebook",
+    "at": "2026-12-12T22:38:47.841Z"
   }
 ]
