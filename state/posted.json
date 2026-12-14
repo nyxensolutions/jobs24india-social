@@ -666,5 +666,23 @@
     "facebook": "1371935239337381_122153978835468144",
     "network": "facebook",
     "at": "2026-12-12T22:38:47.841Z"
+  },
+  {
+    "slotKey": "2026-12-15-blog-carousel",
+    "slug": "warehouse-jobs-in-faridabad",
+    "format": "carousel",
+    "lang": "hi",
+    "instagram": "18042084833851255",
+    "network": "instagram",
+    "at": "2026-12-14T23:06:03.484Z"
+  },
+  {
+    "slotKey": "2026-12-15-blog-carousel-fb",
+    "slug": "warehouse-jobs-in-faridabad",
+    "format": "carousel",
+    "lang": "hi",
+    "facebook": "1371935239337381_122154523335468144",
+    "network": "facebook",
+    "at": "2026-12-14T23:06:19.824Z"
   }
 ]
