@@ -684,5 +684,23 @@
     "facebook": "1371935239337381_122154523335468144",
     "network": "facebook",
     "at": "2026-12-14T23:06:19.824Z"
+  },
+  {
+    "slotKey": "2026-12-15-blog-onepager-en",
+    "slug": "resume-for-freshers-without-experience",
+    "format": "onepager",
+    "lang": "en",
+    "instagram": "18115402901353481",
+    "network": "instagram",
+    "at": "2026-12-15T10:56:22.966Z"
+  },
+  {
+    "slotKey": "2026-12-15-blog-onepager-en-fb",
+    "slug": "resume-for-freshers-without-experience",
+    "format": "onepager",
+    "lang": "en",
+    "facebook": "1371935239337381_122154653025468144",
+    "network": "facebook",
+    "at": "2026-12-15T10:56:29.018Z"
   }
 ]
