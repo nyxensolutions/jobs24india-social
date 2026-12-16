@@ -738,5 +738,23 @@
     "facebook": "1371935239337381_122154919767468144",
     "network": "facebook",
     "at": "2026-12-16T06:44:29.817Z"
+  },
+  {
+    "slotKey": "2026-12-16-promo",
+    "slug": "emp-blue-collar",
+    "format": "promo",
+    "lang": "en",
+    "instagram": "18051411143832118",
+    "network": "instagram",
+    "at": "2026-12-16T17:29:54.539Z"
+  },
+  {
+    "slotKey": "2026-12-16-promo-fb",
+    "slug": "emp-blue-collar",
+    "format": "promo",
+    "lang": "en",
+    "facebook": "1371935239337381_122155040793468144",
+    "network": "facebook",
+    "at": "2026-12-16T17:30:01.306Z"
   }
 ]
