@@ -756,5 +756,23 @@
     "facebook": "1371935239337381_122155040793468144",
     "network": "facebook",
     "at": "2026-12-16T17:30:01.306Z"
+  },
+  {
+    "slotKey": "2026-12-17-blog-carousel-en",
+    "slug": "ctc-vs-in-hand-salary-explained",
+    "format": "carousel",
+    "lang": "en",
+    "instagram": "18082399883755973",
+    "network": "instagram",
+    "at": "2026-12-17T11:53:35.263Z"
+  },
+  {
+    "slotKey": "2026-12-17-blog-carousel-en-fb",
+    "slug": "ctc-vs-in-hand-salary-explained",
+    "format": "carousel",
+    "lang": "en",
+    "facebook": "1371935239337381_122155214961468144",
+    "network": "facebook",
+    "at": "2026-12-17T11:53:45.534Z"
   }
 ]
