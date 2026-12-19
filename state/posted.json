@@ -810,5 +810,23 @@
     "facebook": "1371935239337381_122155405893468144",
     "network": "facebook",
     "at": "2026-12-18T09:58:48.710Z"
+  },
+  {
+    "slotKey": "2026-12-19-promo",
+    "slug": "seek-hindi-listings",
+    "format": "promo",
+    "lang": "hi",
+    "instagram": "18122976428083350",
+    "network": "instagram",
+    "at": "2026-12-19T12:40:39.624Z"
+  },
+  {
+    "slotKey": "2026-12-19-promo-fb",
+    "slug": "seek-hindi-listings",
+    "format": "promo",
+    "lang": "hi",
+    "facebook": "1371935239337381_122155651233468144",
+    "network": "facebook",
+    "at": "2026-12-19T12:40:45.423Z"
   }
 ]
