@@ -301,6 +301,19 @@
     return n;
   };
 
+  /**
+   * Copy the endpoint owes us, or a loud failure.
+   *
+   * Same reasoning as the missing-slide check at the bottom of this file: a
+   * card rendered with a blank line where the call to action should be is
+   * worse than a run that stops, because the blank one gets published. This
+   * fires if the bot is ever newer than the deploy it is asking.
+   */
+  function need(value, field) {
+    if (!value) throw new Error(`slide.${field} missing — the endpoint did not send it`);
+    return value;
+  }
+
   function logo(onNavy, large) {
     const img = document.createElement("img");
     img.className = "wordmark" + (large ? " lg" : "");
@@ -377,7 +390,12 @@
 
     // The link lives in the bio, so the card can only point at it. A URL
     // printed here is not tappable on Instagram and nobody types one in.
-    card.append(el("div", "split-cta", "\u{1F449} पूरी जानकारी — लिंक बायो में"));
+    //
+    // The wording comes from the endpoint, in the language of the card. It
+    // used to be written out here in Hindi, which an English one-pager
+    // printed too — closing a card in the language its reader was chosen for
+    // not reading.
+    card.append(el("div", "split-cta", "\u{1F449} " + need(slide.cta, "cta")));
 
     const foot = el("div", "card-foot");
     foot.append(el("span", "foot-url", "jobs24india.com"));
@@ -493,7 +511,7 @@
     } else {
       body.append(el("div", slide.kind === "cta" ? "cta-text" : "hook", slide.text));
       if (slide.kind === "cta") {
-        body.append(el("div", "cta-sub", "मुफ्त में नौकरी खोजें · jobs24india.com"));
+        body.append(el("div", "cta-sub", need(slide.sub, "sub")));
       }
     }
     card.append(body);
