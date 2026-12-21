@@ -222,7 +222,7 @@ async function main() {
     await renderScene(browser, { kind: "hook", icon: "\u{1F447}", text: one.headline, tag: carousel.tag },
       path.join(outDir, "f1.png"));
     // Scene 2: the figure, on the one-pager's split layout.
-    await renderScene(browser, { kind: "onepager", headline: one.headline, text: one.text, tag: carousel.tag },
+    await renderScene(browser, { kind: "onepager", headline: one.headline, text: one.text, payNote: one.payNote, tag: carousel.tag },
       path.join(outDir, "f2.png"));
     // Scene 3: the end card.
     await renderScene(browser, { kind: "endcard", text: "मुफ्त में नौकरी खोजें" },

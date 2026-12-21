@@ -246,6 +246,40 @@
     background: #eef1f5; border-radius: 1.4cqw; padding: 1.6cqw 3cqw;
   }
 
+  /*
+   * A rupee figure lifted from a guide is an estimate. The article says so
+   * beside it, but a card carries the number alone, and some of those
+   * estimates sit below the notified minimum wage for the state the card will
+   * be seen in. So the endpoint sends the line already written and
+   * renderFact prints whatever it was given: every format built from a fact
+   * carries the note without having to ask for it, and a card whose figures
+   * are statutory gets none. Job cards never carry one either — that figure
+   * is what the employer themself stated.
+   */
+  .pay-note {
+    font-size: 3.3cqw; font-weight: 700; line-height: 1.38;
+    color: #7c8896; margin-top: .6cqw;
+  }
+  .card.is-navy .pay-note { color: #a9c0e4; }
+  /*
+   * A card carrying the note has one line more to fit than the layout was
+   * approved with, and the longest salary facts already filled it. Rather
+   * than let the note push those off the card — the generator refuses to
+   * render an overflowing slide, so the slot would simply go quiet — the
+   * fact gives back a little size, on these cards only.
+   */
+  .card-body.has-pay-note,
+  .split-body.has-pay-note { gap: 2.2cqw; }
+  .card-body.has-pay-note .fact-label,
+  .split-body.has-pay-note .fact-label { font-size: 4.6cqw; }
+  /* The emoji is decoration; the disclosure is not. On a carousel fact slide
+     the icon alone is 11cqw of height, which is most of what the note needs. */
+  .card-body.has-pay-note .icon { font-size: 8cqw; }
+  .card-body.has-pay-note .pairs { gap: 2.6cqw; }
+  .split-body.has-pay-note .pairs { gap: 1.2cqw; }
+  .split-body.has-pay-note .pair-val { font-size: 7.6cqw; }
+  .split-body.has-pay-note .pair-val.is-plain { font-size: 7.2cqw; }
+
   .card-foot {
     position: relative; z-index: 2;
     display: flex; align-items: center; justify-content: space-between;
@@ -278,13 +312,26 @@
 
   // Splits the endpoint's slide string into label + key/value pairs:
   //   "फुल-टाइम (9–10 घंटे) — कुल कमाई: ₹24,000 – ₹34,000"
-  function renderFact(body, text) {
+  function renderFact(body, text, payNote) {
     const emDash = text.indexOf(" — ");
     const label = emDash === -1 ? text : text.slice(0, emDash);
     const rest = emDash === -1 ? "" : text.slice(emDash + 3);
 
+    // Whether a figure is an estimate is a fact about the article, so the
+    // endpoint decides it and hands over the finished line; this prints what
+    // it was given. A card showing the legal minimum wage gets none — calling
+    // that approximate would undercut the one number here that is not.
+    const note = () => {
+      if (!payNote) return;
+      body.classList.add("has-pay-note");
+      body.append(el("div", "pay-note", payNote));
+    };
+
     body.append(el("div", "fact-label", label));
-    if (!rest) return;
+    // A fact with no " — " is a whole sentence rather than a label and its
+    // values. It still carries a figure, so it still carries the note; an
+    // earlier version returned here and dropped it on every such slide.
+    if (!rest) return note();
 
     const chunks = rest.split(" · ");
     const pairs = el("div", "pairs");
@@ -305,6 +352,7 @@
       pairs.append(pair);
     });
     body.append(pairs);
+    note();
   }
 
   function renderOnePager(slide, meta) {
@@ -324,7 +372,7 @@
     // cost about 120px of the height the second value needs — three of the
     // thirteen one-pagers overflowed with it in place.
     const body = el("div", "split-body");
-    renderFact(body, slide.text);
+    renderFact(body, slide.text, slide.payNote);
     card.append(body);
 
     // The link lives in the bio, so the card can only point at it. A URL
@@ -441,7 +489,7 @@
     const body = el("div", "card-body");
     body.append(el("div", "icon", slide.icon));
     if (slide.kind === "fact") {
-      renderFact(body, slide.text);
+      renderFact(body, slide.text, slide.payNote);
     } else {
       body.append(el("div", slide.kind === "cta" ? "cta-text" : "hook", slide.text));
       if (slide.kind === "cta") {
