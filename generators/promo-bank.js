@@ -65,6 +65,46 @@ module.exports = [
     cta: "Post a job — it is free",
   },
 
+  {
+    id: "emp-five-minutes",
+    audience: "employer",
+    lang: "en",
+    eyebrow: "For employers",
+    headline: "A vacancy takes about five minutes to post.",
+    points: [
+      "Write the role, pay and shift once",
+      "It shows up in searches for that city and job type",
+      "Edit or close it whenever the role is filled",
+    ],
+    cta: "Post a job — it is free",
+  },
+  {
+    id: "emp-clear-listing",
+    audience: "employer",
+    lang: "en",
+    eyebrow: "For employers",
+    headline: "Say the pay, the shift and the place.",
+    points: [
+      "Candidates see the commute before they apply",
+      "Clear listings reach people who can do the job",
+      "Fewer calls that go nowhere",
+    ],
+    cta: "Post a job — it is free",
+  },
+  {
+    id: "emp-nearby",
+    audience: "employer",
+    lang: "en",
+    eyebrow: "For employers",
+    headline: "Your next hire probably lives down the road.",
+    points: [
+      "Job seekers search by their own city and area",
+      "Call or WhatsApp applicants directly",
+      "No agency, no commission on any hire",
+    ],
+    cta: "Post a job — it is free",
+  },
+
   // ── Seekers (Hindi) ──────────────────────────────────────────────────────
   {
     id: "seek-free",
@@ -102,6 +142,45 @@ module.exports = [
       "सैलरी, शिफ्ट और जगह — सब साफ लिखा हुआ",
       "फोन से ही अप्लाई करें",
       "दिल्ली NCR और बाकी शहरों में नौकरियां",
+    ],
+    cta: "लिंक बायो में — अभी देखें",
+  },
+  {
+    id: "seek-whatsapp-alerts",
+    audience: "seeker",
+    lang: "hi",
+    eyebrow: "नौकरी की खबर",
+    headline: "नई नौकरी की जानकारी WhatsApp पर पाएं।",
+    points: [
+      "अपने काम से मिलती-जुलती नौकरी आने पर खबर",
+      "जब चाहें बंद कर सकते हैं",
+      "कोई चार्ज नहीं",
+    ],
+    cta: "लिंक बायो में — अभी देखें",
+  },
+  {
+    id: "seek-city-search",
+    audience: "seeker",
+    lang: "hi",
+    eyebrow: "नौकरी खोजें",
+    headline: "अपने शहर और अपने काम के हिसाब से नौकरी खोजें।",
+    points: [
+      "शहर, काम और शिफ्ट से छांटें",
+      "सैलरी लिस्टिंग में पहले से लिखी होती है",
+      "फोन से ही अप्लाई करें",
+    ],
+    cta: "लिंक बायो में — अभी देखें",
+  },
+  {
+    id: "seek-documents",
+    audience: "seeker",
+    lang: "hi",
+    eyebrow: "इंटरव्यू की तैयारी",
+    headline: "इंटरव्यू से पहले ये कागज़ तैयार रखें।",
+    points: [
+      "आधार, पैन और बैंक पासबुक",
+      "10वीं या 12वीं की मार्कशीट, अगर है",
+      "पासपोर्ट साइज़ फोटो और हर कागज़ की फोटोकॉपी",
     ],
     cta: "लिंक बायो में — अभी देखें",
   },

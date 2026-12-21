@@ -1,0 +1,109 @@
+name: Content runway check
+
+# Sunday 09:00 IST (03:30 UTC). Early enough in the week that a thin line can
+# still be refilled before Monday's carousel goes out.
+#
+# This posts nothing. It asks the same endpoint the generators ask and reports
+# how many articles each rotation has left, so "we are running short" arrives
+# as a message rather than as an account that quietly stopped.
+on:
+  schedule:
+    - cron: "30 3 * * 0"
+  workflow_dispatch:
+
+permissions:
+  issues: write
+
+# Deliberately not in the social-bot-content group: this writes no content and
+# must never cancel, or be cancelled by, a run that is actually posting.
+concurrency:
+  group: social-bot-runway
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with: { node-version: "20" }
+
+      - name: Count what is left
+        id: runway
+        env:
+          SITE_URL:          https://www.jobs24india.com
+          SOCIAL_FEED_TOKEN: ${{ secrets.SOCIAL_FEED_TOKEN }}
+        run: node scripts/check-runway.js | tee -a "$GITHUB_STEP_SUMMARY"
+
+      # One open issue, updated, not one per week. A new comment each Sunday on
+      # the same issue says "still short" without burying the Issues tab.
+      - name: Flag a thin runway
+        if: steps.runway.outputs.low == 'true'
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const report = ${{ toJSON(steps.runway.outputs.report) }};
+            const title = "content-low: a posting rotation is running short";
+            const body = [
+              "These lines are close to running out:",
+              "",
+              "```",
+              report,
+              "```",
+              "",
+              "The fix is content in the main repo, not code here:",
+              "",
+              "- Hindi lines: a new translation in `src/data/blog/translations/hi/`",
+              "  feeds the carousel, the one-pager and the reel rotations at once.",
+              "- English lines: add a slug to `ENGLISH_ELIGIBLE` in",
+              "  `src/app/api/social/blog/route.ts`, but only an office or money",
+              "  article — that allowlist is a judgement about the audience, not a",
+              "  backlog to be cleared.",
+              "",
+              "An article whose excerpt runs past ~104 characters cannot produce a",
+              "hook and is skipped, so it adds nothing to these counts even once",
+              "translated.",
+              "",
+              `Checked by [this run](${context.serverUrl}/${context.repo.owner}/${context.repo.repo}/actions/runs/${context.runId}).`,
+            ].join("\n");
+
+            const open = await github.rest.issues.listForRepo({
+              owner: context.repo.owner, repo: context.repo.repo,
+              state: "open", labels: "content-low",
+            });
+            const existing = open.data.find(i => i.title === title);
+            if (existing) {
+              await github.rest.issues.createComment({
+                owner: context.repo.owner, repo: context.repo.repo,
+                issue_number: existing.number, body,
+              });
+            } else {
+              await github.rest.issues.create({
+                owner: context.repo.owner, repo: context.repo.repo,
+                title, labels: ["content-low"], body,
+              });
+            }
+
+      # Closing it is the whole point of reopening it later: an issue that
+      # stays open after the shelves are refilled stops meaning anything.
+      - name: Close the flag once every line is healthy
+        if: steps.runway.outputs.low == 'false'
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const open = await github.rest.issues.listForRepo({
+              owner: context.repo.owner, repo: context.repo.repo,
+              state: "open", labels: "content-low",
+            });
+            for (const issue of open.data) {
+              await github.rest.issues.createComment({
+                owner: context.repo.owner, repo: context.repo.repo,
+                issue_number: issue.number,
+                body: "Every rotation is back above the low-water mark. Closing.",
+              });
+              await github.rest.issues.update({
+                owner: context.repo.owner, repo: context.repo.repo,
+                issue_number: issue.number, state: "closed",
+              });
+            }
