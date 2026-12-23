@@ -902,5 +902,23 @@
     "facebook": "1371935239337381_122156428035468144",
     "network": "facebook",
     "at": "2026-12-22T19:59:32.050Z"
+  },
+  {
+    "slotKey": "2026-12-23-blog-carousel",
+    "slug": "field-sales-executive-salary-incentives",
+    "format": "carousel",
+    "lang": "hi",
+    "instagram": "18113510773951299",
+    "network": "instagram",
+    "at": "2026-12-23T12:34:36.946Z"
+  },
+  {
+    "slotKey": "2026-12-23-blog-carousel-fb",
+    "slug": "field-sales-executive-salary-incentives",
+    "format": "carousel",
+    "lang": "hi",
+    "facebook": "1371935239337381_122156563977468144",
+    "network": "facebook",
+    "at": "2026-12-23T12:34:47.855Z"
   }
 ]
