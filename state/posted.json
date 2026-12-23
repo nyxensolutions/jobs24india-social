@@ -920,5 +920,23 @@
     "facebook": "1371935239337381_122156563977468144",
     "network": "facebook",
     "at": "2026-12-23T12:34:47.855Z"
+  },
+  {
+    "slotKey": "2026-12-23-promo",
+    "slug": "emp-five-minutes",
+    "format": "promo",
+    "lang": "en",
+    "instagram": "18344644264274039",
+    "network": "instagram",
+    "at": "2026-12-23T14:13:03.059Z"
+  },
+  {
+    "slotKey": "2026-12-23-promo-fb",
+    "slug": "emp-five-minutes",
+    "format": "promo",
+    "lang": "en",
+    "facebook": "1371935239337381_122156583951468144",
+    "network": "facebook",
+    "at": "2026-12-23T14:13:08.425Z"
   }
 ]
