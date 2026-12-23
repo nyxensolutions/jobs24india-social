@@ -1,0 +1,14 @@
+{
+  "slug": "emp-five-minutes",
+  "format": "promo",
+  "audience": "employer",
+  "lang": "en",
+  "title": "A vacancy takes about five minutes to post.",
+  "tag": "For employers",
+  "cta": "Post a job — it is free",
+  "url": "https://www.jobs24india.com/",
+  "files": [
+    "content/promo-emp-five-minutes/01.png"
+  ],
+  "generatedAt": "2026-12-23T14:12:36.530Z"
+}
