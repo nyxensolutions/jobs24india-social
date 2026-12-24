@@ -956,5 +956,23 @@
     "facebook": "1371935239337381_122156807685468144",
     "network": "facebook",
     "at": "2026-12-24T12:44:59.149Z"
+  },
+  {
+    "slotKey": "2026-12-25-blog-onepager",
+    "slug": "housekeeping-job-description-salary",
+    "format": "onepager",
+    "lang": "hi",
+    "instagram": "18481889476137445",
+    "network": "instagram",
+    "at": "2026-12-24T19:38:23.766Z"
+  },
+  {
+    "slotKey": "2026-12-25-blog-onepager-fb",
+    "slug": "housekeeping-job-description-salary",
+    "format": "onepager",
+    "lang": "hi",
+    "facebook": "1371935239337381_122156890395468144",
+    "network": "facebook",
+    "at": "2026-12-24T19:38:30.191Z"
   }
 ]
