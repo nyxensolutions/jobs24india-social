@@ -974,5 +974,23 @@
     "facebook": "1371935239337381_122156890395468144",
     "network": "facebook",
     "at": "2026-12-24T19:38:30.191Z"
+  },
+  {
+    "slotKey": "2026-12-25-job",
+    "slug": "b13452d3-d3f5-461f-8375-6640567ca3fd",
+    "format": "job",
+    "lang": "hi",
+    "instagram": "18110948999007812",
+    "network": "instagram",
+    "at": "2026-12-25T10:59:10.190Z"
+  },
+  {
+    "slotKey": "2026-12-25-job-fb",
+    "slug": "b13452d3-d3f5-461f-8375-6640567ca3fd",
+    "format": "job",
+    "lang": "hi",
+    "facebook": "1371935239337381_122157022623468144",
+    "network": "facebook",
+    "at": "2026-12-25T10:59:17.412Z"
   }
 ]
