@@ -1010,5 +1010,23 @@
     "facebook": "1371935239337381_122157053919468144",
     "network": "facebook",
     "at": "2026-12-25T12:29:28.679Z"
+  },
+  {
+    "slotKey": "2026-12-26-promo",
+    "slug": "seek-whatsapp-alerts",
+    "format": "promo",
+    "lang": "hi",
+    "instagram": "17956196556056552",
+    "network": "instagram",
+    "at": "2026-12-26T13:38:31.265Z"
+  },
+  {
+    "slotKey": "2026-12-26-promo-fb",
+    "slug": "seek-whatsapp-alerts",
+    "format": "promo",
+    "lang": "hi",
+    "facebook": "1371935239337381_122157299529468144",
+    "network": "facebook",
+    "at": "2026-12-26T13:38:37.816Z"
   }
 ]
