@@ -1101,5 +1101,23 @@
     "facebook": "1371935239337381_122158216977468144",
     "network": "facebook",
     "at": "2026-12-30T13:01:25.802Z"
+  },
+  {
+    "slotKey": "2026-12-30-promo",
+    "slug": "emp-clear-listing",
+    "format": "promo",
+    "lang": "en",
+    "instagram": "18134968807929927",
+    "network": "instagram",
+    "at": "2026-12-30T14:38:53.375Z"
+  },
+  {
+    "slotKey": "2026-12-30-promo-fb",
+    "slug": "emp-clear-listing",
+    "format": "promo",
+    "lang": "en",
+    "facebook": "1371935239337381_122158241307468144",
+    "network": "facebook",
+    "at": "2026-12-30T14:38:58.417Z"
   }
 ]
