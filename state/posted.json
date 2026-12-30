@@ -1083,5 +1083,23 @@
     "facebook": "1371935239337381_122157974757468144",
     "network": "facebook",
     "at": "2026-12-29T11:48:33.019Z"
+  },
+  {
+    "slotKey": "2026-12-30-blog-carousel",
+    "slug": "how-to-get-promoted-from-executive-to-supervisor",
+    "format": "carousel",
+    "lang": "hi",
+    "instagram": "18131298922912365",
+    "network": "instagram",
+    "at": "2026-12-30T13:01:15.665Z"
+  },
+  {
+    "slotKey": "2026-12-30-blog-carousel-fb",
+    "slug": "how-to-get-promoted-from-executive-to-supervisor",
+    "format": "carousel",
+    "lang": "hi",
+    "facebook": "1371935239337381_122158216977468144",
+    "network": "facebook",
+    "at": "2026-12-30T13:01:25.802Z"
   }
 ]
