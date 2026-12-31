@@ -1119,5 +1119,23 @@
     "facebook": "1371935239337381_122158241307468144",
     "network": "facebook",
     "at": "2026-12-30T14:38:58.417Z"
+  },
+  {
+    "slotKey": "2026-12-31-blog-carousel-en",
+    "slug": "how-to-read-your-salary-slip",
+    "format": "carousel",
+    "lang": "en",
+    "instagram": "17974961004228375",
+    "network": "instagram",
+    "at": "2026-12-31T13:25:06.256Z"
+  },
+  {
+    "slotKey": "2026-12-31-blog-carousel-en-fb",
+    "slug": "how-to-read-your-salary-slip",
+    "format": "carousel",
+    "lang": "en",
+    "facebook": "1371935239337381_122158481199468144",
+    "network": "facebook",
+    "at": "2026-12-31T13:25:17.058Z"
   }
 ]
