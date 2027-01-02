@@ -1173,5 +1173,23 @@
     "facebook": "1371935239337381_122158738641468144",
     "network": "facebook",
     "at": "2027-01-01T13:53:03.620Z"
+  },
+  {
+    "slotKey": "2027-01-02-promo",
+    "slug": "seek-city-search",
+    "format": "promo",
+    "lang": "hi",
+    "instagram": "18127082095982839",
+    "network": "instagram",
+    "at": "2027-01-02T13:59:36.323Z"
+  },
+  {
+    "slotKey": "2027-01-02-promo-fb",
+    "slug": "seek-city-search",
+    "format": "promo",
+    "lang": "hi",
+    "facebook": "1371935239337381_122158963953468144",
+    "network": "facebook",
+    "at": "2027-01-02T13:59:41.448Z"
   }
 ]
